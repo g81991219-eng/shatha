@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+.menu, .main, .gallery, .footer {
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    height: 300px;
+    overflow: auto;
+}
+
+.menu {
+    background-color: #f8c8dc;
+}
+
+.main {
+    background-color: #c8e6f8;
+}
+
+.gallery {
+    background-color: #d8f8c8;
+}
+
+.footer {
+    background-color: #f8e7c8;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    display: inline-block;
+    margin: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    background-color: #333;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.gallery img {
+    width: 300px;
+    height: 300px;
+    border: 4px solid #333;
+    border-radius: 10px;
+    margin: 10px;
+}
